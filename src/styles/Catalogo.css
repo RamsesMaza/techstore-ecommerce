@@ -1,0 +1,229 @@
+.catalogo-page {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background-color: #121212;
+  color: #fff;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+.filters {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 250px;
+  width: 100%;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.filters h2 {
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+.filters label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ddd;
+}
+
+.filters select,
+.filters input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: none;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.apply-btn:hover {
+  background: #0056b3;
+}
+
+.catalogo-content {
+  flex: 1;
+  background: #181818;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  color: #00aaff;
+}
+
+
+.card {
+  background: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 10px;
+}
+
+.card-title {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #fff;
+}
+
+.card-description {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.card-price {
+  color: #00aaff;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.pagination button.active {
+  background: #007bff;
+  color: white;
+}
+
+.pagination button:hover {
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .catalogo-page {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filters {
+    max-width: 100%;
+    width: 90%;
+  }
+
+  .catalogo-content {
+    width: 100%;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .filters {
+    padding: 15px;
+  }
+
+  .apply-btn {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .cards-container {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .card-image {
+    height: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .catalogo-page {
+    padding: 10px;
+  }
+
+  .filters {
+    width: 100%;
+    max-width: none;
+    border-radius: 6px;
+  }
+
+  .catalogo-content {
+    padding: 10px;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination {
+    gap: 4px;
+  }
+
+  .pagination button {
+    padding: 5px 8px;
+    font-size: 0.85rem;
+  }
+}
+
+
+.card-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  font-weight: 600;
+}
+
+.card-btn:hover {
+  background: #0056b3;
+}

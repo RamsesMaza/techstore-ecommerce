@@ -1,0 +1,195 @@
+.nosotros-page {
+  background-color: #0b0f17;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.nosotros-hero {
+  background-image: url("https://cdn.pixabay.com/photo/2021/02/04/16/04/technology-5980975_1280.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.nosotros-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.nosotros-overlay h1 {
+  font-size: 2.8rem;
+  color: #00aaff;
+}
+
+.nosotros-overlay h1 span {
+  color: #00ffcc;
+}
+
+.nosotros-overlay p {
+  color: #ccc;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.nosotros-historia {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 20px;
+  justify-content: center;
+}
+
+.historia-texto {
+  max-width: 550px;
+}
+
+.historia-texto h2 {
+  color: #00aaff;
+  margin-bottom: 15px;
+}
+
+.historia-texto p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.historia-imagen img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.nosotros-mv {
+  background: #111624;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.mv-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #141a25;
+  border-radius: 12px;
+  padding: 25px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-5px);
+}
+
+.mv-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.mv-card h3 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+
+.nosotros-equipo {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.nosotros-equipo h2 {
+  color: #00aaff;
+  margin-bottom: 10px;
+}
+
+.equipo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.equipo-card {
+  background: #141a25;
+  padding: 20px;
+  border-radius: 12px;
+  width: 230px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.equipo-card:hover {
+  transform: translateY(-6px);
+}
+
+.equipo-card img {
+  width: 100%;
+  height: 230px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.nosotros-valores {
+  background: #0f1421;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.nosotros-valores h2 {
+  color: #00aaff;
+  margin-bottom: 30px;
+}
+
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.valor-card {
+  background: #141a25;
+  border-radius: 12px;
+  padding: 20px;
+  color: #ccc;
+  transition: transform 0.3s ease;
+}
+
+.valor-card:hover {
+  transform: translateY(-5px);
+}
+
+.valor-card h3 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .historia-texto, .historia-imagen {
+    text-align: center;
+  }
+  .mv-card {
+    max-width: 100%;
+  }
+  .equipo-card {
+    width: 90%;
+  }
+}

@@ -1,0 +1,50 @@
+.popular-searches {
+  margin: 20px auto;
+  max-width: 1100px;
+  text-align: center;
+  padding: 20px;
+}
+
+.popular-searches h2 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: white;
+  font-weight: 600;
+}   
+
+.search-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.search-item {
+  background-color: #333;
+  border: 1px solid #525151;
+  border-radius: 25px;
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-item:hover {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .popular-searches h2 {
+    font-size: 1.5rem;
+  }
+
+  .search-item {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}
